@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerMaster" id="{0e15cf26-27e4-4820-997c-e0f141df83e3}">
+		<property name="name">
+			<value>Master Bus</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{7e2039af-4995-452b-9490-6000dcbdc14b}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{fe67ec03-c2cf-4def-b43e-0303c64b5623}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{a92aad04-d4b7-4f62-a431-1050a33ce7d0}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{7e2039af-4995-452b-9490-6000dcbdc14b}">
+		<relationship name="effects">
+			<destination>{039ed1c6-5902-4b8a-bc1d-645476556663}</destination>
+			<destination>{7750f704-3c66-46a2-9325-dabe5ed4a3cd}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{fe67ec03-c2cf-4def-b43e-0303c64b5623}">
+		<property name="overridingOutputFormat">
+			<value>2</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{039ed1c6-5902-4b8a-bc1d-645476556663}" />
+	<object class="MultibandEqEffect" id="{7750f704-3c66-46a2-9325-dabe5ed4a3cd}">
+		<property name="frequencyA">
+			<value>22000</value>
+		</property>
+	</object>
+</objects>

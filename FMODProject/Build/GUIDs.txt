@@ -1,0 +1,16 @@
+{c04e8da2-182f-4741-8d76-6089422c8c05} bank:/Master
+{5853ad76-6954-0b03-0b3f-ea77b3df8a9d} bank:/Master.strings
+{0e15cf26-27e4-4820-997c-e0f141df83e3} bus:/
+{b63317e1-3c15-47ff-81dc-68ba07845982} bus:/Music
+{121f961a-38fa-4cd1-a5c1-acc442fca856} bus:/SFX
+{021c4447-817f-483c-a9dd-a9df10317297} event:/Music/BackgroundMusic
+{45c87b33-675c-4d75-bff3-a69a54a33b02} event:/SFX/Enemy/Hellephant/Death
+{e63b54a6-044a-4586-91a3-ab71d21e3667} event:/SFX/Enemy/Hellephant/Hurt
+{6279a4f4-159c-4432-9bf6-8b476b067aec} event:/SFX/Enemy/ZomBear/Death
+{8cc1aa8b-2a92-4e78-96d2-60313ae816ac} event:/SFX/Enemy/ZomBear/Hurt
+{5c25ad3c-99ca-42e1-8db7-2c81072209c5} event:/SFX/Enemy/ZomBunny/Death
+{ee6d7a13-2cca-4fe2-a4da-d90b9d78a6e1} event:/SFX/Enemy/ZomBunny/Hurt
+{0703146a-870f-4258-9a4a-c58a27a8d22b} event:/SFX/Player/Death
+{4e879cb5-fece-4619-992b-2604bd99e7da} event:/SFX/Player/Hurt
+{1b6ae18e-6892-44fb-92d5-fcd64edf513e} event:/SFX/Player/Shoot
+{32f68e7a-74ef-44a2-86d0-ae3e986d8349} snapshot:/Paused

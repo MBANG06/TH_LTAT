@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9d92e241-3fa7-46f2-94af-70c4851c8163}">
+		<property name="assetPath">
+			<value>ZomBunny Death.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.0365306122448981</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{697c3f49-843f-4904-bb67-23b6883268c3}</destination>
+		</relationship>
+	</object>
+</objects>
